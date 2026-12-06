@@ -25,19 +25,19 @@
 
 - When you make changes to the content of a book and close it without saving, a prompt will pop up reminding you to save.
 
-### **6.** _World Play Time_ (1.21.9+)
+### **6.** _World Play Time_ (1.21.1, 1.21.9+)
 
 - Display the playtime for each world on the world selection screen.
 
-### **7.** _Lower Shield_ (1.21.9+)
+### **7.** _Lower Shield_ (1.21.1, 1.21.9+)
 
 - The shield appears lower, not obstructing the field of view.
 
-### **8.** _Totem Bar_ (1.21.9+)
+### **8.** _Totem Bar_ (1.21.1, 1.21.9+)
 
 - Display a bar icon to indicate the number of totems you currently possess.
 
-### **9.** _Potion Bar_ (1.21.9+)
+### **9.** _Potion Bar_ (1.21.1, 1.21.9+)
 
 - Display compact progress bars for active status effects on the HUD.
 - The bar position can be configured with presets, including center, plus custom X/Y offsets.
@@ -45,7 +45,7 @@
 - Disabled by default since 10.2.1; enable it in the config.
 - The Y offset can auto-adapt (a Y offset of 23 is used when Jade is loaded).
 
-### **10.** _Mounted Bars_ (26.2+)
+### **10.** _Mounted Bars_ (1.21.1, 26.1+)
 
 - The food bar and experience bar stay visible while riding a mount (vanilla hides them behind the mount health and jump charge bars).
 - Supports an Auto adaptation mode: disabled automatically when Better Mount HUD or Leave My Bars Alone is loaded.

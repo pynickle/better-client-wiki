@@ -8,8 +8,10 @@ As its name suggests, this is a **_client-side_** only mod with all the features
 
 ## Dependency
 
-The vast majority of the features are switchable, and you can easily configure them visually within the game by **"YetAnotherConfigLib"** mod
+The vast majority of the features are switchable, and you can easily configure them visually within the game by **[YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl)**.
 
-Configuration files are also available.
+Configuration files (`config/better_client/client.json`) are also available for direct editing.
 
-**Since 5.0.0 version, YACL has become an optional dependency. But still suggest you to install it.**
+- **YACL is optional** across all actively maintained versions (`1.21.1`, `26.1.2`, and `26.3`), though still strongly recommended.
+- On Fabric, install **Mod Menu** (or **Catalogue** + **Menulogue**) alongside YACL to open the config screen from the mods list.
+- No additional library mod (such as Architectury API) is required.

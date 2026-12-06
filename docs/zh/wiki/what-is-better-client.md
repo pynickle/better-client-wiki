@@ -8,8 +8,10 @@
 
 ## 依赖项
 
-绝大多数功能均可自由启用/禁用，您可通过 **YetAnotherConfigLib** 模组在游戏内直观配置。
+绝大多数功能均可自由启用/禁用，您可通过 **[YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl)** 模组在游戏内直观配置。
 
-同时提供配置文件支持。
+同时支持直接编辑配置文件（`config/better_client/client.json`）。
 
-**自 5.0.0 版本起，YACL 已成为可选依赖项。但仍建议您安装该模组。**
+- 在所有积极维护的版本（`1.21.1`、`26.1.2`、`26.3`）中，**YACL 均为可选依赖项**，但仍强烈建议安装。
+- 在 Fabric 端，安装 **Mod Menu**（或 **Catalogue** + **Menulogue**）并搭配 YACL 即可从模组列表打开配置界面。
+- 无需额外前置库模组（如 Architectury API）。

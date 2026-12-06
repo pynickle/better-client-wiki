@@ -1,10 +1,10 @@
 ﻿# Optimization
 
-### **1.** _Music Pause_ (1.21.6+)
+### **1.** _Music Pause_ (1.21.1, 1.21.6+)
 
 - Now, when the game is paused, the music will also pause, just like in versions 1.21.5 and below.
 
-### **2.** _World Icon Update_ (1.21.6+)
+### **2.** _World Icon Update_ (1.21.1, 1.21.6+)
 
 - This makes the single-player world icon regenerate each time the world is loaded instead of keeping the original icon.
 
