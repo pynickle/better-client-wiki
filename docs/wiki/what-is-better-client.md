@@ -12,6 +12,6 @@ The vast majority of the features are switchable, and you can easily configure t
 
 Configuration files (`config/better_client/client.json`) are also available for direct editing.
 
-- **YACL is optional** across all actively maintained versions (`1.21.1`, `26.1.2`, and `26.3`), though still strongly recommended.
+- **YACL is optional** across all actively maintained versions (`1.21.1`, `26.1.2`, and `26.4`), though still strongly recommended.
 - On Fabric, install **Mod Menu** (or **Catalogue** + **Menulogue**) alongside YACL to open the config screen from the mods list.
 - No additional library mod (such as Architectury API) is required.
