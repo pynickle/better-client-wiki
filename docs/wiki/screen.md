@@ -49,3 +49,11 @@
 
 - The food bar and experience bar stay visible while riding a mount (vanilla hides them behind the mount health and jump charge bars).
 - Supports an Auto adaptation mode: disabled automatically when Better Mount HUD or Leave My Bars Alone is loaded.
+
+### **11.** _Hide Ambient Effects_ (1.21.1, 26.1+)
+
+- Hides HUD icons and particles for ambient status effects (such as beacons, conduits, and modded ambient effects).
+- HUD icon hiding applies to both the vanilla top-right effect HUD and Better Client's Potion Bar, while keeping ambient effects visible in the inventory screen.
+- Particle hiding applies only to the local player and filters per effect, so non-ambient potion particles stay visible even when combined with ambient effects.
+- HUD icon hiding and particle hiding can each be toggled independently.
+- Supports an Auto adaptation mode: disabled automatically when Hidden Beacon HUD And Particles (`hbhap`) is loaded.
